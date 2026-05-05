@@ -112,3 +112,4 @@ GPT Researcher is an experimental application provided "as-is". It is designed f
 
 ## ✉️ Support
 Join our community on [Discord](https://discord.gg/QgZXvJAccX) or visit our [Documentation](https://docs.gptr.dev) for more information.
+# local_data_analyst
